@@ -4,7 +4,7 @@
   "private": true,
   "description": "Kyle Eeles — full-stack developer portfolio",
   "scripts": {
-    "serve": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000 --directory site",
     "build": "echo \"Static site: no build step required.\""
   }
 }

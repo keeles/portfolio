@@ -1,0 +1,27 @@
+version: "3"
+services:
+  portfolio:
+    build: .
+    container_name: "portfolio-site"
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: "unless-stopped"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+      - /tmp
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+      read_only: true
+      security_opt:
+        - no-new-privileges:true
+      tmpfs:
+        - /var/cache/nginx
+        - /var/run
+        - /tmp

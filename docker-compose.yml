@@ -18,10 +18,3 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
-      read_only: true
-      security_opt:
-        - no-new-privileges:true
-      tmpfs:
-        - /var/cache/nginx
-        - /var/run
-        - /tmp
